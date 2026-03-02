@@ -1,0 +1,9 @@
+{
+  "name": "AI TourGuide: AR City Guide",
+  "description": "Point your camera at any landmark to instantly hear its history. AI-powered recognition, real-time search, and narrated audio tours.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
